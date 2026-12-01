@@ -79,15 +79,7 @@
       "quickSearch" : 1,
       "changeable" : 0
     },
-    {
-      "key" : "下饭",
-      "name" : "💥下饭┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiJuXiaFanGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
-    },
+    
     {
       "key" : "AppV7 | 大师兄",
       "name" : "💥师兄┃秒播",
