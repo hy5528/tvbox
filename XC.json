@@ -912,13 +912,7 @@
     }, 
         
 		{"name": "广西移动直播","type": 0,"url": "https://gh-proxy.org/https://github.com/Healer-sys/Home/blob/main/iptv/gx.m3u","ua": "Herissmon/2016","epg": "http://epg.112114.xyz/?ch={name}&date={date}"},
-        {
-            "name": "综合直播",
-            "type": 0,
-            "playerType": 2,
-            "url": "http://193.123.86.190:14888/TV/iptv.php",
-            "ua": "bingcha/1.1 (mianfeifenxiang) "
-        },
+       
 		 {
             "name": "虎牙一起看",
             "type": 0,
