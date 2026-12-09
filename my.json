@@ -14,16 +14,7 @@
             "changeable": 0
         },
 		
-	{
-      "key" : "粤迷",
-      "name" : "🦊粤迷┃港剧",
-      "type" : 3,
-      "api" : "csp_MaiDuiDuiGuard",
-      "timeout" : 10,
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 1
-    },
+	
     {
       "key" : "韩剧",
       "name" : "🐱韩迷┃外剧",
