@@ -337,66 +337,7 @@
         "dataIv" : "1234567887654321"
       }
     },
-	 {
-      "key": "huayi",
-      "name": "华谊|软件",
-      "type": 3,
-      "api": "csp_HBAppDramaCAT",
-      "ext": {
-        "host": "http://43.240.158.154:18004",
-        "pkg": "com.lxf.sncgtzxyx",
-        "appName": "华谊",
-        "version": "6.0.0.1",
-        "decrypt": "0",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "juzhi",
-      "name": "橘汁|软件",
-      "type": 3,
-      "api": "csp_HBAppDramaCAT",
-      "ext": {
-        "host": "http://juziapp.hzhcbkj.cn",
-        "pkg": "com.asjdhjhd.mgd.p3",
-        "appName": "橘汁",
-        "version": "3.0.7.0",
-        "decrypt": "1",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
-        "categories": "20:电影,21:剧集,22:综艺,23:动漫,24:短剧,25:直播,26:漫剧"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "lanniao",
-      "name": "蓝鸟|软件",
-      "type": 3,
-      "api": "csp_HBAppQiCAT",
-      "ext": {
-        "site": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
-        "dataKey": "oW5UxZ5kWVr1DI69",
-        "dataIv": "oW5UxZ5kWVr1DI69",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
+	 
  {
             "key": "苹果",
             "name": "🎀苹果┃APP",
