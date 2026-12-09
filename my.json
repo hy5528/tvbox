@@ -287,22 +287,7 @@
         "buildSignature" : "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       }
     },
-    {
-      "key" : "蓝鹰",
-      "name" : "👑蓝鹰丨APP",
-      "type" : 3,
-      "api" : "csp_AppQi",
-      "searchable" : 1,
-      "changeable" : 1,
-	  "jar" : "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/6f1e49c30e53b2af23c1598713e5e808.jpg;md5;367b30616fb382b237c4b9105e41d5f2",
-      "ext" : {
-        "url" : "http://103.217.190.91:5566",
-        "dataKey" : "hagYExMdMkeWfemK",
-        "dataIv" : "hagYExMdMkeWfemK",
-        "init" : "initV122",
-        "ua" : "okhttp/3.10.0"
-      }
-    },
+   
    
     {
       "key" : "魔方",
@@ -318,7 +303,50 @@
         "dataIv" : "1234567887654321"
       }
     },
-		
+	{
+      "key": "tiantang",
+      "name": "天堂|软件",
+      "type": 3,
+      "api": "csp_HBAppDramaCAT",
+      "ext": {
+        "host": "http://122.228.193.211:18008",
+        "pkg": "com.dytiantang.one",
+        "appName": "电影天堂",
+        "version": "3.0.0.7",
+        "decrypt": "0",
+		"jar" : "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;84c994f037b50c8ac206df5a780147be",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt"
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      }
+    },
+    {
+      "key": "pingguo",
+      "name": "苹果|软件",
+      "type": 3,
+      "api": "csp_HBAppDramaCAT",
+      "ext": {
+        "host": "http://122.228.193.211:18008",
+        "pkg": "com.juechufsh.android.xpg1",
+        "appName": "小苹果",
+        "version": "1.0.0.3",
+        "decrypt": "0",
+		"jar" : "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;84c994f037b50c8ac206df5a780147be",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt"
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      }
+    },		
  {
             "key": "苹果",
             "name": "🎀苹果┆APP",
