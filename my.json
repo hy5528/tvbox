@@ -1,6 +1,6 @@
 //     当前接口：http://www.xn--sss604efuw.net/tv
 {
-    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/b8dd1a2814d9e09181f679d3ef09eb6e.jpg;md5;fa149671d3bfb3a718b98c77f47cef45",
+    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/17d9edc960abb9846381a33009c8b0e7.jpg;md5;847e8bd93214a132475af1099e4cac05",
 	"wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
@@ -194,7 +194,36 @@
       "searchable" : 1,
       "changeable" : 0
     },
-		
+	 {
+      "key" : "alllive",
+      "name" : "🎮一直播┃直播",
+      "type" : 3,
+      "api" : "csp_AllliveGuard",
+      "style" : {
+        "type" : "rect",
+        "ratio" : 1.597
+      },
+      "timeout" : 15,
+      "playerType" : "2",
+      "searchable" : 0,
+      "quickSearch" : 0,
+      "changeable" : 0,
+      "ext" : "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8="
+    },
+	{
+      "key" : "爱刷",
+      "name" : "♻️爱刷┃短视",
+      "type" : 3,
+      "api" : "csp_SsspGuard",
+      "searchable" : 0,
+      "quickSearch" : 0,
+      "changeable" : 0,
+      "style" : {
+        "type" : "rect",
+        "ratio" : 1.597
+      },
+      "ext" : {}
+    },	
     {
       "key" : "农民影视",
       "name" : "💡农民｜影视",
