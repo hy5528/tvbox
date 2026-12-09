@@ -912,7 +912,7 @@
     }, 
         
 		{"name": "广西移动直播","type": 0,"url": "https://gh-proxy.org/https://github.com/Healer-sys/Home/blob/main/iptv/gx.m3u","ua": "Herissmon/2016","epg": "http://epg.112114.xyz/?ch={name}&date={date}"},
-       
+        {"name": "咪咕电视","type": 0,"url": "https://gh-proxy.org/https://github.com/ioptu/migu-video/blob/main/migu.m3u","playerType": 2},
 		 {
             "name": "虎牙一起看",
             "type": 0,
