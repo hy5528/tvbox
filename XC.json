@@ -16,183 +16,218 @@
             "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt"
         },
         
-        {
-      "key" : "WexHanXiaoQuan",
-      "name" : "💥韩剧┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiHanXiaoQuanGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+       {
+      "key": "WexHanXiaoQuan",
+      "name": "💥韩剧┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiHanXiaoQuanGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiGuaZi",
-      "name" : "💥瓜子┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiGuaZiGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiGuaZi",
+      "name": "💥瓜子┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuaZiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiDuBoKu",
-      "name" : "💥独播┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiDuBoKuGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiYueYue",
-      "name" : "💥闪电┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiYueYueGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiDuBoKu",
+      "name": "💥独播┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiDuBoKuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiWenCai",
-      "name" : "💥文才┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiWenCaiGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiYueYue",
+      "name": "💥闪电┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiYueYueGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexFengYe4K",
-      "name" : "💥小枫┃秒播",
-      "type" : 3,
-      "api" : "csp_WexFengYe4KGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiWenCai",
+      "name": "💥文才┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiWenCaiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "賤賤",
-      "name" : "💥贱片┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiJianPianGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexFengYe4K",
+      "name": "💥小枫┃秒播💥",
+      "type": 3,
+      "api": "csp_WexFengYe4KGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
-    
     {
-      "key" : "AppV7 | 大师兄",
-      "name" : "💥师兄┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAppV7Guard",
-      "searchable" : 1,
-      "changeable" : 0,
-      "ext" : {
-        "config" : "AppV7Dsx",
-        "proxyImg" : false
+      "key": "賤賤",
+      "name": "💥贱片┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJianPianGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJuZhiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "下饭",
+      "name": "💥下饭┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJuXiaFanGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "AppV7 | 大师兄",
+      "name": "💥师兄┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Dsx",
+        "proxyImg": false
       },
-      "timeout" : 120
+      "timeout": 120
     },
     {
-      "key" : "AppV7 | 粉猪追剧",
-      "name" : "💥粉猪┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAppV7Guard",
-      "searchable" : 1,
-      "changeable" : 0,
-      "ext" : {
-        "config" : "AppV7Fz",
-        "proxyImg" : false
+      "key": "AppV7 | 粉猪追剧",
+      "name": "💥粉猪┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Fz",
+        "proxyImg": false
       },
-      "timeout" : 120
+      "timeout": 120
     },
     {
-      "key" : "AppV7 | 追剧达人",
-      "name" : "💥追剧┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAppV7Guard",
-      "searchable" : 1,
-      "changeable" : 0,
-      "ext" : {
-        "config" : "AppV7Zjdr",
-        "proxyImg" : false
+      "key": "AppV7 | 追剧达人",
+      "name": "💥追剧┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Zjdr",
+        "proxyImg": false
       },
-      "timeout" : 120
+      "timeout": 120
     },
     {
-      "key" : "AppV7 | 小柚子",
-      "name" : "💥柚子┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAppV7Guard",
-      "searchable" : 1,
-      "changeable" : 0,
-      "ext" : {
-        "config" : "AppV7Xyz",
-        "proxyImg" : false
+      "key": "AppV7 | 小柚子",
+      "name": "💥柚子┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Xyz",
+        "proxyImg": false
       },
-      "timeout" : 120
+      "timeout": 120
     },
     {
-      "key" : "AppV7 | 蒙太奇",
-      "name" : "💥太奇┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAppV7Guard",
-      "searchable" : 1,
-      "changeable" : 0,
-      "ext" : {
-        "config" : "AppV7Mtq",
-        "proxyImg" : false
+      "key": "AppV7 | 蒙太奇",
+      "name": "💥太奇┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Mtq",
+        "proxyImg": false
       },
-      "timeout" : 120
+      "timeout": 120
     },
     {
-      "key" : "AppV7 | 小黄人",
-      "name" : "💥黄人┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAppV7Guard",
-      "searchable" : 1,
-      "changeable" : 0,
-      "ext" : {
-        "config" : "AppV7Xhr",
-        "proxyImg" : false
+      "key": "AppV7 | 小黄人",
+      "name": "💥黄人┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Xhr",
+        "proxyImg": false
       },
-      "timeout" : 120
+      "timeout": 120
     },
     {
-      "key" : "WexAiYiYs",
-      "name" : "💥伊影┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiYiYsGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiYiYs",
+      "name": "💥伊影┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiYiYsGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiReBo",
-      "name" : "💥热播┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiReBoGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiReBo",
+      "name": "💥热播┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiReBoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiBoBo",
-      "name" : "🎇伯伯┃秒播",
-      "type" : 3,
-      "api" : "csp_WexAiBoBoGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiBoBo",
+      "name": "🎇伯伯┃秒播🎇",
+      "type": 3,
+      "api": "csp_WexAiBoBoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
-      "key" : "WexAiIkanBot",
-      "name" : "🎇爱看┃采集",
-      "type" : 3,
-      "api" : "csp_WexAiIkanBotGuard",
-      "searchable" : 1,
-      "quickSearch" : 1,
-      "changeable" : 0
+      "key": "WexAiIkanBot",
+      "name": "🎇爱看┃采集🎇",
+      "type": 3,
+      "api": "csp_WexAiIkanBotGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
 	   {
       "key" : "农民影视",
@@ -405,7 +440,22 @@
             "searchable": 1,
             "changeable": 0
         },
-		
+{
+      "key": "MusicAiIKtv",
+      "name": "🎼KTV┃音乐🎼",
+      "type": 3,
+      "api": "csp_MusicAiIKtvGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+{
+      "key": "MusicAiKuWo",
+      "name": "🎼酷听┃音乐🎼",
+      "type": 3,
+      "api": "csp_MusicAiKuWoGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
 {"key": "MusicAiKuWoa","name": "💕小酷┆音乐","type": 3,"api": "csp_MusicAiKuWoaGuard","searchable": 1,"changeable": 0,"jar": "http://oss4liview.moji.com/thd_file/2026/11/04/690e7f13e63718e6ea88add0c59d4289.jpg;md5;86cb2cdcd99e29334004b80e48007e9a"},
 {"key": "MusicAi163","name": "💕易听┆音乐","type": 3,"api": "csp_MusicAi163Guard","searchable": 1,"changeable": 0,"jar": "http://oss4liview.moji.com/thd_file/2026/11/04/690e7f13e63718e6ea88add0c59d4289.jpg;md5;86cb2cdcd99e29334004b80e48007e9a"},
 
