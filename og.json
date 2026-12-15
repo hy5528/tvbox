@@ -54,9 +54,8 @@
 {"key":"VIP","name":"🧿VIP｜影视","type":3,"api":"csp_XBPQ","jar":"https://ncstatic-file.clewm.net/rsrc/2026/0307/11/98d51d4d95c5cf1b67e74af45cc4445f.jpg;md5;4d860d06ec233dbcb891b76055f099d5","ext":{"\u526f\u6807\u9898":"\u6b27\u6b4c\u4e13\u5c5e","请求头":"User-Agent$MOBILE_UA","编码":"UTF-8","分类url":"https://www.vipdy.vip/;;!H"}},
 
 //短剧
- {"key": "红果短剧","name": "🎭红果┆短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/ne7359/tvurl/blob/main/py/红果短剧.py","genre": "shortdrama"},	
+{"key": "红果短剧","name": "🎭红果┆短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/ne7359/tvurl/blob/main/py/红果短剧.py","genre": "shortdrama"},	
 {"key": "七星短剧","name": "🎭七星┆短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/py/七星短剧.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},        
-{"key": "py_XY影视","name": "🎭星芽┆短剧","type": 3,"searchable": 1,"quickSearch": 1, "filterable": 1,"api": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/py/XYDJ.py","order_num": 5,"ext": ""},
 {"key": "暴风短剧","name": "🎭暴风┆短剧","type": 1,"api": "https://bfzyapi.com/api.php/provide/vod","searchable": 0,"quickSearch": 1,"filterable": 1,"playerType": 2,"categories": ["短剧大全","反转爽文","穿越年代","重生民国","现代言情","女恋总裁","都市脑洞","闪婚离婚","古装仙侠"]},
 {"key":"豆瓣短剧","name":"🎭豆瓣┆短剧","type":1,"api":"https://caiji.dbzy5.com/api.php/provide/vod","searchable":1,"changeable":1,"categories":["短剧大全", "反转爽剧","穿越现代","重生民国","现代都市","言情总裁","悬疑烧脑","古装仙侠"]},
 {"key":"360短剧","name":"🎭360┆短剧","type":1,"api":"https://360zyzz.com/api.php/provide/vod","searchable":1,"changeable":1,"categories":["爽文短剧","年代穿越","重生民国","现代都市","女频恋爱","成长逆袭","古装仙侠"]},		
