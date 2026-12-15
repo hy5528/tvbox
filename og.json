@@ -47,12 +47,6 @@
 	 
 {"key": "直播转点播","name": "📺电视┆点播","playerType": 1,"type": 3,"api": "https://gh-proxy.com/https://github.com/hy5528/tvbox/blob/main/js/lib/zb.min.js","searchable": 1,"quickSearch": 0,"filterable": 0,"ext": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/sub/zb.json"},
 
-//磁力
-
-{"key":"电影港","name":"🎃电影｜磁力","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/XYQHiker/电影港.json"},
-{"key":"New6v","name":"🎃New6V｜磁力","type":3,"api":"csp_New6v","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://www.xb6v.com"},
-{"key":"美剧迷","name":"🎃美剧迷｜磁力","type":3,"api":"csp_MeijuMi","searchable":1,"quickSearch":1,"filterable":1},
-{"key":"迅雷吧","name":"🎃迅雷吧｜磁力","type":3,"api":"csp_Xunlei8","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://xunlei8.me"},
 
 //csp_XBPQ
 {"key":"农民","name":"🧿农民｜影视","type":3,"api":"csp_XBPQ","jar":"https://ncstatic-file.clewm.net/rsrc/2026/0307/11/98d51d4d95c5cf1b67e74af45cc4445f.jpg;md5;4d860d06ec233dbcb891b76055f099d5","ext":{"\u526f\u6807\u9898":"\u6b27\u6b4c\u4e13\u5c5e","请求头":"User-Agent$MOBILE_UA","编码":"UTF-8","分类url":"https://vip.wwgz.cn:5200/;;!H"}},
