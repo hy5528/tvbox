@@ -11,17 +11,14 @@
 
 {"key":"热播影视","name":"💡热播｜影视","type":3,"api":"csp_AppRJ","searchable":1,"quickSearch":1,"filterable":0,"ext":{"url":"http://v.rbotv.cn"}},
 {"key":"农民影视","name":"💡农民｜影视","type":3,"api":"csp_Wwys","ext":"https://vip.wwgz.cn:5200"},
-{"key":"瓜子1影视","name":"💡瓜子｜影视","type":3,"api":"csp_Gz360"},
 {"key":"移动","name":"💡移动｜影视","type":3,"api":"csp_Yidong4K","searchable":1,"quickSearch":1,"filterable":1,"timeout":60},
 {"key":"柠檬","name":"💡柠檬｜影视","type":3,"api":"csp_Nmvod","playerType":2,	"jar":"https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png;md5;939FFBC2941A28CA533F2653FA4B449E","ext":"7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},
-{"key":"一起影视","name":"💡一起┃影视","type":3,"api":"csp_AppYQK","searchable":1,"quickSearch":1,"filterable":0},
-
 
 //App
 
 {"key":"剧圈99","name":"👑剧圈丨APP","type":3,"api":"csp_App99","ext":{"host":"http://124.221.3.182:19987/app/bn","appkey":"d1f0c269eab74d93821fffc9befdbbba","versionName":"1.2.0","name":"剧圈圈","package":"com.qingtangxiaozhuan.xyz","buildNumber":"2002","buildSignature":"054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"}},
 {"key":"半日99","name":"👑半日丨APP","type":3,"api":"csp_App99","ext":{"host":"http://103.217.190.91:19987/app/bn","appkey":"24d625a8a29b4700a1a294c6f3b29e2c","versionName":"3.5.8","name":"半日闲","package":"com.yf.lelian","buildNumber":"2001","buildSignature":"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"}},
-{"key":"蓝鹰","name":"👑蓝鹰丨APP","type":3,"api":"csp_AppQi","searchable":1,"changeable":1,"ext":{"url":"http://103.217.190.91:5566","dataKey":"hagYExMdMkeWfemK","dataIv":"hagYExMdMkeWfemK","init":"initV122","ua":"okhttp/3.10.0"}},
+
 {"key":"魔方","name":"👑魔方丨APP","type":3,"api":"csp_AppGet","searchable":1,"changeable":1,"ext":{"url":"https://www.douy32mf.top","dataKey":"1234567887654321","dataIv":"1234567887654321"}},
 {"key":"茉莉","name":"👑茉莉丨APP","type":3,"api":"csp_AppGet","searchable":1,"changeable":1,"ext":{"site":"https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt","dataKey":"88689667dce61725","dataIv":"88689667dce61725"}},
 
