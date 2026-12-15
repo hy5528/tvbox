@@ -11,7 +11,6 @@
 
 {"key":"热播影视","name":"💡热播｜影视","type":3,"api":"csp_AppRJ","searchable":1,"quickSearch":1,"filterable":0,"ext":{"url":"http://v.rbotv.cn"}},
 {"key":"农民影视","name":"💡农民｜影视","type":3,"api":"csp_Wwys","ext":"https://vip.wwgz.cn:5200"},
-{"key":"三六零","name":"💡三六｜视频","type":3,"api":"csp_SP360"},
 {"key":"瓜子1影视","name":"💡瓜子｜影视","type":3,"api":"csp_Gz360"},
 {"key":"移动","name":"💡移动｜影视","type":3,"api":"csp_Yidong4K","searchable":1,"quickSearch":1,"filterable":1,"timeout":60},
 {"key":"柠檬","name":"💡柠檬｜影视","type":3,"api":"csp_Nmvod","playerType":2,	"jar":"https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png;md5;939FFBC2941A28CA533F2653FA4B449E","ext":"7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"},
