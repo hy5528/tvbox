@@ -685,18 +685,7 @@
       "logo": "https://tb.zbds.top/logo/{name}.png",
       "timeout": 7
     }, 
-        {
-            "name": "风云试看",
-            "type": 0,
-            "url": "http://iptv.4666888.xyz/FYTV.txt",
-            "timeout": 10
-        },
-        {
-            "name": "尘墨",
-            "type": 0,
-            "url": "https://52xiaobai.cn/ceshi/zb.php",
-            "timeout": 10
-        }
+      
 		{"name": "广西移动直播","type": 0,"url": "https://gh-proxy.org/https://github.com/Healer-sys/Home/blob/main/iptv/gx.m3u","ua": "Herissmon/2016","epg": "http://epg.112114.xyz/?ch={name}&date={date}"},
         {"name": "咪咕电视","type": 0,"url": "https://gh-proxy.org/https://github.com/ioptu/migu-video/blob/main/migu.m3u","playerType": 2},
         {
