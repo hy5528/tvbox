@@ -356,6 +356,12 @@
 {"key": "jsdb","name": "💝金陵 ┆PY","type": 3,"api": "https://gh-proxy.org/https://github.com/ne7359/tvurl/blob/main/py/jsdb.py","searchable": 1,"quickSearch": 1,"filterable": 1,"changeable": 1},
 {"key": "影视播放","name": "🌟老张┆影视","type": 4,"api": "http://zhangqun1818.serv00.net/zh/2242.php"}, 
 {"key": "影视单播放","name": "🌟影视┆播放","type": 4,"api": "http://zhangqun1818.serv00.net/zh/2243.php"},
+{"key": "影视iy","name": "💝影视┆iy","type": 3,"api": "https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py"},
+{"key": "小鹿","name": "💝小鹿┆PY","type": 3,"api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py"},
+{"key": "河豚","name": "💝河豚┆PY","type": 3,"api": "https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py"},
+{"key": "qkw1","name": "💝全看┆影院","type": 3,"api": "https://mpimg.cn/down.php/dd661a252935cd30df6aa185e23d4488.py","searchable": 1},
+{"key": "SZ","name": "💝山楂┆影视","type": 3,"api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"},
+{"key": "橘汁","name": "💝橘汁┆PY","type": 3,"api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"},
 
 {"key": "红果短剧","name": "🎭红果┆短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/ne7359/tvurl/blob/main/py/红果短剧.py","genre": "shortdrama"},		
 {"key": "七星短剧","name": "🎭七星┃短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/py/七星短剧.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},        
