@@ -178,19 +178,14 @@
       "changeable" : 1
     },
     {
-      "key" : "AiDj",
-      "name" : "❤️AI剧┃弹幕",
-      "type" : 3,
-      "api" : "csp_AiDjGuard",
-      "ext" : {
-        "type" : "video",
-        "name" : "短剧",
-        "danMu" : false
-      },
-      "indexs" : 0,
-      "quickSearch" : 1,
-      "searchable" : 1,
-      "changeable" : 0
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+	  "jar" : "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227", 
+      "changeable": 0
     },
 	
     {
