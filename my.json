@@ -304,6 +304,7 @@
 {"key": "qkw1","name": "💝全看┆影院","type": 3,"api": "https://mpimg.cn/down.php/dd661a252935cd30df6aa185e23d4488.py","searchable": 1},
 {"key": "SZ","name": "💝山楂┆影视","type": 3,"api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"},
 {"key": "橘汁","name": "💝橘汁┆PY","type": 3,"api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py"},
+ {"key" : "我的哔哩","name" : "💝哔哩┆影视","type" : 3,"api" : "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py"},
 		
  {"key": "红果短剧","name": "🎭红果┆短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/ne7359/tvurl/blob/main/py/红果短剧.py","genre": "shortdrama"},		
 {"key": "七星短剧","name": "🎭七星┆短剧","type": 3,"api": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/py/七星短剧.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},        
@@ -322,12 +323,7 @@
 {"key": "Music24bit","name": "💕无损┆音乐","type": 3,"api": "csp_Music24bit","searchable": 1,"changeable": 1,"jar": "https://qiniu.gongxueyun.com/upload/4919333/2026-11-29/report/905948676_2_1795953602223.jar;md5;2060e2de432396fb0244d0f0f4f56702","ext": {"categories": ["周杰伦","林俊杰","陈奕迅","邓紫棋","薛之谦"]}},
 {"key": "爱听音乐","name": "💕爱听┆PY","type": 3,"searchable": 0,"quickSearch": 0,"changeable": 0,"api": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/py/%E7%88%B1%E5%90%AC%E9%9F%B3%E4%B9%90.py"},
 {"key": "酷我PY","name": "💕酷我┆PY","type": 3,"api": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/py/kuwo.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1,"playerType": 2},
- {
-      "key" : "我的哔哩",
-      "name" : "我的哔哩",
-      "type" : 3,
-      "api" : "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py"
-    },
+
 
 {"key": "bilibigq","name": "🧡吾爱┆歌曲","type": 3,"api": "csp_BiliGuard","searchable": 1,"quickSearch": 1,"filterable": 1,"changeable": 0,"style": {"type": "rect","ratio": 1.433},"ext": {"json": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/sub/bilisong.txt"}},
 {"key": "bilibiyq","name": "💖吾爱┆乐器","type": 3,"api": "csp_BiliGuard","searchable": 1,"quickSearch": 1,"filterable": 1,"changeable": 0,"style": {"type": "rect","ratio": 1.433},"ext": {"json": "https://gh-proxy.org/https://github.com/hy5528/tvbox/blob/main/sub/吾爱乐器.txt"}},
