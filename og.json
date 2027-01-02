@@ -286,6 +286,7 @@
             "type": 3,
             "quickSearch": 1,
             "api": "csp_AppGet",
+            "jar": "https://play.iptv365.org/欧歌/spider.jar",
             "ext": {
                 "url": "http://tv.yy-fun.cc",
                 "dataKey": "qkxnwkfjwpcnwycl",
