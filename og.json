@@ -19,58 +19,7 @@
             "api": "csp_Douban",
             "searchable": 0
         },
-        {
-            "key": "豆瓣1",
-            "name": "📢公告❤更新11.27❤",
-            "type": 3,
-            "api": "csp_Notice",
-            "searchable": 1,
-            "jar": "https://play.iptv365.org/欧歌/jars/豆瓣1.jar",
-            "ext": "http://jar.yy.xn--dkw.xn--6qq986b3xl/m/公告?b=an装🅱na"
-        },
-        
-        {
-            "key": "csp_woog",
-            "name": "🐲玩歌｜4K弹幕",
-            "type": 3,
-            "changeable": "0",
-            "api": "csp_Duopan",
-            "filterable": 1,
-            "jar": "https://play.iptv365.org/欧歌/jars/csp_woog.jar",
-            "ext": {
-                "site_urls": [
-                    "https://woog.nxog.fun",
-                    "https://woog.nxog.eu.org",
-                    "https://woog.xn--dkw.xn--6qq986b3xl"
-                ],
-                "url_key": "woog",
-                "threadinfo": {
-                    "chunksize": 276,
-                    "threads": 16
-                }
-            }
-        },
-        {
-            "key": "欧哥",
-            "name": "🐲装歌｜4K弹幕",
-            "type": 3,
-            "changeable": "0",
-            "api": "csp_Duopan",
-            "filterable": 1,
-            "jar": "https://play.iptv365.org/欧歌/jars/config.jar",
-            "ext": {
-                "site_urls": [
-                    "https://ogkk.nxog.fun",
-                    "https://ogkk.nxog.eu.org",
-                    "https://ogkk.xn--dkw.xn--6qq986b3xl"
-                ],
-                "url_key": "欧哥",
-                "threadinfo": {
-                    "chunksize": 293,
-                    "threads": 16
-                }
-            }
-        },
+ 
        
         {
             "key": "荐片",
