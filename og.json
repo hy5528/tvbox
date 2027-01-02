@@ -221,16 +221,6 @@
         
         
         {
-            "key": "八号影视",
-            "name": "🧿八号｜影视",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://play.iptv365.org/欧歌/json/八号影视.json"
-        },
-        {
             "key": "农民",
             "name": "🧿农民｜影视",
             "type": 3,
@@ -238,67 +228,7 @@
             "jar": "https://play.iptv365.org/欧歌/jars/养生堂.jar",
             "ext": "https://play.iptv365.org/欧歌/json/农民影视.json"
         },
-        {
-            "key": "永乐",
-            "name": "🧿永乐｜影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "https://play.iptv365.org/欧歌/jars/养生堂.jar",
-            "ext": {
-                "副标题": "欧歌专属",
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类url": "https://www.ylys.tv/;;!H"
-            }
-        },
-        {
-            "key": "韩国",
-            "name": "🧿韩国｜影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "https://play.iptv365.org/欧歌/jars/养生堂.jar",
-            "ext": "https://play.iptv365.org/欧歌/json/韩剧看看.json"
-        },
-        {
-            "key": "小鸭",
-            "name": "🧿小鸭｜影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "https://play.iptv365.org/欧歌/jars/养生堂.jar",
-            "ext": {
-                "副标题": "欧歌专属",
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类url": "https://777tv.ai/;;!H"
-            }
-        },
-        {
-            "key": "老王",
-            "name": "🧿老王｜影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "https://play.iptv365.org/欧歌/jars/养生堂.jar",
-            "ext": {
-                "副标题": "欧歌专属",
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类url": "https://www.laowang.co/;;!H"
-            }
-        },
-        {
-            "key": "快快",
-            "name": "🧿快快｜影视",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "jar": "https://play.iptv365.org/欧歌/jars/养生堂.jar",
-            "ext": {
-                "副标题": "欧歌专属",
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类url": "https://4k4k.live/;;!H"
-            }
-        },
-        
+
         
         {
             "key": "哔哩学堂",
