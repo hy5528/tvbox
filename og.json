@@ -25,29 +25,10 @@
             "type": 3,
             "api": "csp_Notice",
             "searchable": 1,
-            "jar": "./jars/豆瓣1.jar",
+            "jar": "https://play.iptv365.org/欧歌/jars/豆瓣1.jar",
             "ext": "http://jar.yy.xn--dkw.xn--6qq986b3xl/m/公告?b=an装🅱na"
         },
-        {
-            "key": "config",
-            "name": "🐲歌配置｜中心",
-            "type": 3,
-            "jar": "./jars/config.jar",
-            "api": "csp_Config",
-            "searchable": 0
-        },
-        {
-            "key": "配置中心",
-            "name": "❤配置｜中心",
-            "type": 3,
-            "api": "csp_Config",
-            "searchable": 0,
-            "changeable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.597
-            }
-        },
+        
         {
             "key": "csp_woog",
             "name": "🐲玩歌｜4K弹幕",
@@ -55,7 +36,7 @@
             "changeable": "0",
             "api": "csp_Duopan",
             "filterable": 1,
-            "jar": "./jars/csp_woog.jar",
+            "jar": "https://play.iptv365.org/欧歌/jars/csp_woog.jar",
             "ext": {
                 "site_urls": [
                     "https://woog.nxog.fun",
@@ -76,7 +57,7 @@
             "changeable": "0",
             "api": "csp_Duopan",
             "filterable": 1,
-            "jar": "./jars/config.jar",
+            "jar": "https://play.iptv365.org/欧歌/jars/config.jar",
             "ext": {
                 "site_urls": [
                     "https://ogkk.nxog.fun",
@@ -90,23 +71,7 @@
                 }
             }
         },
-        {
-            "key": "夸快夸快",
-            "name": "❤夸快｜4K弹幕",
-            "type": 3,
-            "api": "csp_PanWebShare",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 1,
-            "ext": {
-                "site": [
-                    "https://ogkk.nxog.eu.org",
-                    "https://ogkk.nxog.fun",
-                    null
-                ]
-            }
-        },
+       
         {
             "key": "荐片",
             "name": "💡荐片｜影视",
