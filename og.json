@@ -194,7 +194,7 @@
             "key": "聚搜",
             "name": "🐢聚搜┃影视",
             "type": 3,
-            "api": "./api/AppToV5.py",
+            "api": "https://play.iptv365.org/欧歌/api/AppToV5.py",
             "ext": "http://101.35.85.16:5555"
         },
         {
